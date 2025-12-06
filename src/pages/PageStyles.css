@@ -1,0 +1,207 @@
+/* Upgraded UI – cleaner, softer, more modern */
+
+:root {
+  --bg: #f3f5f8;
+  --card-bg: #ffffff;
+  --border: #e3e7ed;
+  --text: #2d3436;
+  --primary: #3498db;
+  --primary-dark: #2980b9;
+  --success: #2ecc71;
+  --success-dark: #27ae60;
+  --danger: #e74c3c;
+  --danger-dark: #c0392b;
+  --radius: 12px;
+  --shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Tahoma, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  max-width: 980px;
+  margin: 50px auto;
+  padding: 32px;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 26px;
+  color: #1f2d3d;
+  font-weight: 600;
+}
+
+/* Form */
+.student-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.student-form input {
+  flex: 1 1 220px;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fafbfc;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-form input:focus {
+  border-color: var(--primary);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.25);
+}
+
+.student-form button {
+  padding: 11px 22px;
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.05s ease;
+}
+
+.student-form button:hover {
+  background-color: var(--primary-dark);
+}
+
+.student-form button:active {
+  transform: scale(0.98);
+}
+
+/* Search + Sort */
+.search-sort {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.search-sort input {
+  flex: 1;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fafbfc;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-sort input:focus {
+  border-color: var(--success);
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.25);
+  outline: none;
+}
+
+.search-sort button {
+  padding: 9px 18px;
+  background-color: var(--success);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.05s ease;
+}
+
+.search-sort button:hover {
+  background-color: var(--success-dark);
+}
+
+.search-sort button:active {
+  transform: scale(0.98);
+}
+
+/* Table */
+.student-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  font-size: 15px;
+}
+
+.student-table th,
+.student-table td {
+  border: 1px solid #e8eaef;
+  padding: 12px;
+  text-align: center;
+}
+
+.student-table th {
+  background-color: #f7f9fb;
+  font-weight: 600;
+}
+
+.student-table tr:nth-child(even) {
+  background-color: #fafbfc;
+}
+
+.student-table tr:hover {
+  background-color: #f0f4f8;
+}
+
+/* Buttons in actions */
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 78px;
+  height: 36px;
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, transform 0.05s ease;
+  text-decoration: none;
+}
+
+.action-btn:hover {
+  background-color: var(--primary-dark);
+}
+
+.action-btn:active {
+  transform: scale(0.96);
+}
+
+.delete-btn {
+  background-color: var(--danger) !important;
+}
+
+.delete-btn:hover {
+  background-color: var(--danger-dark) !important;
+}
+
+.action-cell {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
